@@ -1,0 +1,3 @@
+C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/.cxx/Debug/47252a5g/x86_64/CMakeFiles/yuvrajbank.dir
+C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/.cxx/Debug/47252a5g/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/.cxx/Debug/47252a5g/x86_64/CMakeFiles/rebuild_cache.dir
