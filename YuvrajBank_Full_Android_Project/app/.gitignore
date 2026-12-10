@@ -1,0 +1,12 @@
+
+.gradle/
+.idea/
+build/
+**/build/
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+local.properties
+*.iml
+**/.ninja_deps
+**/.ninja_log
