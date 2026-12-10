@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\yuvra\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\.cxx\\Debug\\4em6b2x4\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\yuvra\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\.cxx\\Debug\\4em6b2x4\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "yuvrajbank::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "yuvrajbank",
+      "output": "C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\build\\intermediates\\cxx\\Debug\\4em6b2x4\\obj\\x86\\libyuvrajbank.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\yuvra\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\yuvra\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": []
+}

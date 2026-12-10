@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/.cxx/Debug/1n1q6n6j/x86",
+  "command": "C:\\Users\\yuvra\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=i686-none-linux-android23 --sysroot=C:/Users/yuvra/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dyuvrajbank_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\yuvrajbank.dir\\native-lib.c.o -c C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\src\\main\\cpp\\native-lib.c",
+  "file": "C:\\Users\\yuvra\\Downloads\\Yuvraj_Bank_Full_Source_With_Drawables\\YuvrajBank_Full_Android_Project\\app\\src\\main\\cpp\\native-lib.c"
+}
+]

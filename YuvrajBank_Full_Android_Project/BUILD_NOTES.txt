@@ -1,0 +1,5 @@
+If Gradle sync reports that Gradle wrapper JAR/scripts are missing:
+- In Android Studio, open the Gradle tool window and use the configured
+  Gradle 8.9 installation, or generate wrapper files from a local Gradle 8.9
+  installation with: gradle wrapper --gradle-version 8.9
+- Keep gradle/wrapper/gradle-wrapper.properties pointing to Gradle 8.9.

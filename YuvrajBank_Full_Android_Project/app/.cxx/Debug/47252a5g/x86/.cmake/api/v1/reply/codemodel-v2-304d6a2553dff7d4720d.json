@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "yuvrajbank",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "yuvrajbank::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yuvrajbank-Debug-eac1bb9a3557cf10aa1a.json",
+					"name" : "yuvrajbank",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/.cxx/Debug/47252a5g/x86",
+		"source" : "C:/Users/yuvra/Downloads/Yuvraj_Bank_Full_Source_With_Drawables/YuvrajBank_Full_Android_Project/app/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.yuvrajbank.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.yuvrajbank.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 2
+        versionName '2.0'
+        externalNativeBuild {
+            cmake { cppFlags '-std=c11' }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    externalNativeBuild {
+        cmake { path 'src/main/cpp/CMakeLists.txt' }
+    }
+}

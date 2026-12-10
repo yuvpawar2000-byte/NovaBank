@@ -1,0 +1,19 @@
+                        -HC:\Users\yuvra\Downloads\Yuvraj_Bank_Full_Source_With_Drawables\YuvrajBank_Full_Android_Project\app\src\main\cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=23
+-DANDROID_PLATFORM=android-23
+-DANDROID_ABI=x86
+-DCMAKE_ANDROID_ARCH_ABI=x86
+-DANDROID_NDK=C:\Users\yuvra\AppData\Local\Android\Sdk\ndk\27.0.12077973
+-DCMAKE_ANDROID_NDK=C:\Users\yuvra\AppData\Local\Android\Sdk\ndk\27.0.12077973
+-DCMAKE_TOOLCHAIN_FILE=C:\Users\yuvra\AppData\Local\Android\Sdk\ndk\27.0.12077973\build\cmake\android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=C:\Users\yuvra\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe
+-DCMAKE_CXX_FLAGS=-std=c11
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\yuvra\Downloads\Yuvraj_Bank_Full_Source_With_Drawables\YuvrajBank_Full_Android_Project\app\build\intermediates\cxx\Debug\1n1q6n6j\obj\x86
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\yuvra\Downloads\Yuvraj_Bank_Full_Source_With_Drawables\YuvrajBank_Full_Android_Project\app\build\intermediates\cxx\Debug\1n1q6n6j\obj\x86
+-DCMAKE_BUILD_TYPE=Debug
+-BC:\Users\yuvra\Downloads\Yuvraj_Bank_Full_Source_With_Drawables\YuvrajBank_Full_Android_Project\app\.cxx\Debug\1n1q6n6j\x86
+-GNinja
+                        Build command args: []
+                        Version: 2
